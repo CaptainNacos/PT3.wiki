@@ -1,0 +1,7 @@
+# User Interface
+* Starting - The starting screen for Pac-man is the map. Player will start playing after pressing any key.
+* Gaming - Player is spawn at a fixed starting point with three chance of dying, and start running to consume all the dots around the maze. When player consumed a big dots, which is powerful, hunters will turn into ghosts (which afraid Pac-man), the player will become hunter and is available to beat hunters for few seconds. The game will exceed to next round when player consumed all the dots in the maze.
+* Levels - The difficulty of the game will increase when player complete every single round. The speed of the hunters will increase and the period of hunters turn into ghosts will become shorter. This will make Pac-man difficult to escape.
+* Scores - Consuming each dots will get 100 scores, power dots will get 200 scores, beating hunter will get 400 scores. The scores will keep counting unless player has no more chances to continue.
+* Sounds - There is an starting music, gaming music, and ending music. Starting music is for player to prepare himself. When gaming, an alarm style music will be playing and every single dots consumed will have an sound effect as well as power dots. When player get killed, a sad voice clip will be played.
+* Ending - Shows the score of player and "Game Over".
