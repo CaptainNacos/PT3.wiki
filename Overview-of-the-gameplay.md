@@ -1,1 +1,1 @@
-test
+**Pac-man** is a survival game designed for all people. User will control a character which is Pac-man, trying to escape the haunt of hunters around a maze with some interesting music. The objective for Pac-man is to consume all the points in the map. Pac-man can become hunter for few seconds by consuming powers in the map. 
