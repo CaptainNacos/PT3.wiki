@@ -24,6 +24,6 @@ A random human being on a floating rock in Space somewhere near the Milky Way
 <br />
 
 ###  **Marcus Marrio Anak Nikol**
- ![](https://user-images.githubusercontent.com/71064222/94102950-e1b35600-fe65-11ea-9af2-8e3a47991254.jpg)
+
 
 Yet another random human being on the same floating rock in Space orbiting a giant ball of fire
