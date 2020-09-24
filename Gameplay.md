@@ -6,6 +6,8 @@ Starting off in the game as Pac-Man, the player is given three lives, where losi
 
 ### Enemies
 
+![Enemies](https://upload.wikimedia.org/wikipedia/en/5/51/Pacman_title_na.png)<br /><br />
+
 Playing as Pac-Man, there are four antagonists in the shape of ghosts, namely Blinky (Red), Pinky (Pink), Inky (Cyan) and Clyde (Orange). At the starting of the game, they are collected at their home in the center of the map. Each of them has a distinct role and personality throughout the gameplay:
 
 * Blinky will chase after the player
