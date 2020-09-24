@@ -4,8 +4,6 @@ Welcome to the PT3 wiki!
 
 ## TEAM MEMBERS:
 <br />
-<br />
-<br />
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Hong Lin Low**
 
@@ -16,15 +14,11 @@ A random computer science student who was born on the 29th of September and like
 <br />
 <br />
 <br />
-<br />
-<br />
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Josiah Yang Qi**
 ![](https://user-images.githubusercontent.com/71064222/94099786-4f5b8400-fe5e-11ea-8b0e-1b0d214e0c42.jpg)
 
 A random human being on a floating rock in Space somewhere near the Milky Way
-<br />
-<br />
 <br />
 <br />
 <br />
