@@ -5,6 +5,16 @@ Welcome to the PT3 wiki!
 ## TEAM MEMBERS:
 
 
-### **Hong Lin Low**&nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;**Josiah Yang Qi**&nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;**Marcus Marrio Anak Nikol**
+### **Hong Lin Low**
+
+A random computer science student who likes playing sports
+<br />
+<br />-
+<br />
+<br />
+![](https://user-images.githubusercontent.com/71064222/94099786-4f5b8400-fe5e-11ea-8b0e-1b0d214e0c42.jpg)
+### **Josiah Yang Qi**
+A random human being on a rock floating through Space in the Milky Way
 
 
+### **Marcus Marrio Anak Nikol**
