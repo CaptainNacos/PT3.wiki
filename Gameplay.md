@@ -2,7 +2,7 @@
 
 ### Mechanics
 
-Starting off in the game as Pac-Man, the player is given three lives, where losing all lives will result in a game over. The goal is to eat all the dots to advance to the next level. Every dot awards the player a score, and continuous succession of collecting a certain amount of dots will spawn an item which provides a high amount of score. 
+Starting off in the game as Pac-Man, the player is given three lives, where losing all lives will result in a game over. The goal is to eat all the dots to advance to the next level. Every dot awards the player a score, and continuous succession of collecting a certain amount of dots will spawn an item which provides a high amount of score. There are altogether 255 level in Pac-Man.
 
 ### Enemies
 
